@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Haris - Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Dark Mode Toggle -->
+    <button id="darkModeToggle" class="dark-mode-btn">🌓</button>
+
+    <!-- Navigation -->
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" data-aos="fade-in">
+      <h1>Muhammad Haris</h1>
+      <h2>Frontend Developer</h2>
+      <p>I build beautiful, responsive websites.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn">Hire Me</a>
+        <a href="#" class="btn download-btn" id="downloadResume"
+          >Download Resume</a
+        >
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="about" data-aos="fade-up">
+      <h2>About Me</h2>
+      <div class="about-content">
+        <p>
+          I'm a passionate Front-End Developer with a strong focus on creating
+          responsive, user-friendly, and visually appealing websites and web
+          applications. I specialize in HTML, CSS, JavaScript, and React.js, and
+          I enjoy turning creative ideas into real-world digital experiences.
+        </p>
+        <p>
+          My goal is always to build clean, maintainable code and ensure a
+          seamless user experience across all devices. Through internships and
+          personal projects, I've gained hands-on experience with real
+          development challenges and love solving problems through design and
+          logic.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills" data-aos="fade-up">
+      <h2>My Skills</h2>
+      <ul>
+        <li data-aos="fade-right">HTML5</li>
+        <li data-aos="fade-right" data-aos-delay="100">CSS3</li>
+        <li data-aos="fade-right" data-aos-delay="200">Bootstrap</li>
+        <li data-aos="fade-right" data-aos-delay="300">JavaScript</li>
+        <li data-aos="fade-right" data-aos-delay="400">React</li>
+        <li data-aos="fade-right" data-aos-delay="500">Responsive Design</li>
+        <li data-aos="fade-right" data-aos-delay="600">Git & GitHub</li>
+      </ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects" data-aos="fade-up">
+      <h2>My Projects</h2>
+      <div class="project-grid">
+        <!-- Project 1 -->
+        <div class="project-card" data-aos="flip-left">
+          <img src="/img/landing -page.png" alt="Project 1" />
+          <h3>Landing Page</h3>
+          <p>A responsive landing page built with HTML & CSS.</p>
+          <a
+            href="https://github.com/muhammmadHaris/Landing-page.git"
+            class="btn"
+            >View Project</a
+          >
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card" data-aos="flip-left" data-aos-delay="200">
+          <img src="/img/todo-app.webp" alt="Project 2" />
+          <h3>Todo App</h3>
+          <p>A simple todo app using JavaScript.</p>
+          <a
+            href="https://github.com/muhammmadHaris/Todo-project.git"
+            class="btn"
+            >View Project</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact" data-aos="fade-up">
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <div class="social-links">
+        <a href="mailto:haris2020khattak@gmail.com">📧 Email</a>
+        <a href="https://github.com/muhammmadHaris" target="_blank"
+          >🐱 GitHub</a
+        >
+        <a
+          href="https://www.linkedin.com/in/muhammad-haris-779490309"
+          target="_blank"
+          >🔗 LinkedIn</a
+        >
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2024 Muhammad Haris. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
